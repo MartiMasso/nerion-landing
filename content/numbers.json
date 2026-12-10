@@ -1,0 +1,58 @@
+{
+  "numbers": {
+    "P": "6.5",
+    "eff": "30.9",
+    "rpm": "15,017",
+    "box_t": "18.2",
+    "kit_t": "6.9",
+    "T_exh": "574",
+    "ext_L": "12.2",
+    "ext_W": "2.4",
+    "ext_H": "2.9",
+    "next_P": "10",
+    "next_eff": "40",
+    "barge_deck_demand": "100",
+    "barge_deck_n": "17",
+    "barge_deck_spare": "one",
+    "barge_deck_installed": "110.5",
+    "barge_deck_L": "100",
+    "barge_demand": "100",
+    "barge_n": "17",
+    "barge_spare": "one",
+    "barge_installed": "110.5",
+    "barge_L": "140",
+    "barge_gas_saved": "31",
+    "datacentre_demand": "57.5",
+    "datacentre_n": "12",
+    "datacentre_spare": "two",
+    "datacentre_installed": "78",
+    "datacentre_L": "150",
+    "datacentre_it": "50",
+    "frigate_demand": "12",
+    "frigate_n": "2",
+    "frigate_spare": "no",
+    "frigate_installed": "13",
+    "frigate_L": "140",
+    "icebreaker_demand": "40",
+    "icebreaker_n": "8",
+    "icebreaker_spare": "one",
+    "icebreaker_installed": "52",
+    "icebreaker_L": "150",
+    "fleet_n": "39",
+    "fleet_MW": "253.5"
+  },
+  "pins": {
+    "core": [
+      32.79,
+      47.24
+    ],
+    "generator": [
+      51.78,
+      51.9
+    ],
+    "converter": [
+      66.79,
+      37.79
+    ]
+  }
+}
