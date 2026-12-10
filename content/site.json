@@ -1,0 +1,140 @@
+{
+  "company": "Nerion",
+  "legal_name": "Nerion Power Systems",
+  "tagline": "Plug-in power",
+  "url": "",
+  "description": "A complete {P} MW gas turbine power plant in one 40-foot container. Lifted like cargo, connected to fuel and a cable. More power is more containers.",
+
+  "contact": {
+    "email": "",
+    "booking_url": "",
+    "booking_label": "Book a call",
+    "cta_label": "Talk to us"
+  },
+
+  "nav": [
+    ["#module", "Module"],
+    ["#applications", "Applications"],
+    ["#film", "Film"],
+    ["#next", "What comes next"]
+  ],
+
+  "hero": {
+    "headline": "Plug-in power.",
+    "lead": "A complete {P} MW gas turbine power plant in one 40-foot container. Lifted like cargo, connected to fuel and a cable. More power is more containers.",
+    "film_label": "Watch the film",
+    "figures": [
+      ["{P} MW", "of electricity from one 40-foot container"],
+      ["{box_t} t", "lifted aboard as ordinary cargo"],
+      ["{barge_demand} MW", "is {barge_n} containers, {barge_spare} of them in reserve"]
+    ]
+  },
+
+  "how": {
+    "title": "On board in one lift.",
+    "image_alt": "A Nerion power module being lowered by crane onto the aft deck of a ship, next to modules already in place.",
+    "steps": [
+      ["Lift", "The module comes aboard as ordinary cargo: {box_t} t in a 40-foot frame. A crane and a deck are enough."],
+      ["Connect", "The air kit goes on the roof. Then fuel in and cable out."],
+      ["Add", "Power comes in steps of {P} MW. One more container is the reserve, the growth or the replacement."]
+    ]
+  },
+
+  "module": {
+    "title": "One container. {P} MW.",
+    "text": "Gas turbine, high-speed generator and power electronics on one base frame, inside a 40-foot high-cube enclosure. The generator turns with the turbine, so there is no gearbox; the converter delivers grid frequency.",
+    "image_alt": "Cutaway of the module: the gas turbine, the high-speed generator on the same shaft and the power converter cabinets inside a 40-foot container frame.",
+    "labels": {
+      "core": "Gas turbine",
+      "generator": "High-speed generator, no gearbox",
+      "converter": "Power converter"
+    },
+    "specs": [
+      ["Electrical output", "{P} MW"],
+      ["Efficiency (LHV)", "{eff} %"],
+      ["Shaft speed", "{rpm} rpm, direct drive"],
+      ["Enclosure", "40' high cube, {ext_L} × {ext_W} × {ext_H} m"],
+      ["Mass", "{box_t} t, plus {kit_t} t of roof air kit"],
+      ["Exhaust", "{T_exh} °C, usable for heat recovery"],
+      ["Fuel", "Natural gas, by pipe or as LNG"]
+    ]
+  },
+
+  "film": {
+    "title": "Four vessels. One module.",
+    "text": "The same container on a power barge, a floating data centre, a frigate and a polar icebreaker: {fleet_n} modules, {fleet_MW} MW installed.",
+    "label": "Play the Nerion film"
+  },
+
+  "applications": {
+    "title": "Where it goes first",
+    "cards": [
+      {
+        "image": "barge",
+        "alt": "A 140 m power barge drawn see-through: rows of Nerion modules in a closed machinery hall, with exhaust boilers and two funnels above.",
+        "title": "Power barge",
+        "figure": "{barge_demand} MW -> {barge_n} modules",
+        "points": [
+          "A closed machinery hall; {barge_spare} in reserve covers any unit.",
+          "One filtered air intake. Boilers on the exhaust would save {barge_gas_saved} % of the gas.",
+          "The hull is laid out to take a reactor later."
+        ]
+      },
+      {
+        "image": "datacentre",
+        "alt": "A 150 m ship that is a data centre, with Nerion power modules on its aft deck.",
+        "title": "Floating data centre",
+        "figure": "{datacentre_it} MW of IT -> {datacentre_n} modules",
+        "points": [
+          "Its own power on the aft deck; {datacentre_spare} in reserve.",
+          "No wait for a grid connection.",
+          "A module is changed in one lift while the others run."
+        ]
+      },
+      {
+        "image": "frigate",
+        "alt": "A frigate under way, drawn see-through, with one Nerion module in each of two machinery spaces.",
+        "title": "Frigate",
+        "figure": "{frigate_demand} MW -> {frigate_n} modules",
+        "points": [
+          "One in each machinery space, in place of the diesel generator sets.",
+          "Two compartments: one fire does not black the ship out.",
+          "The same container can stand in a mission bay as extra power."
+        ]
+      },
+      {
+        "image": "icebreaker",
+        "alt": "A polar icebreaker among ice floes, drawn see-through, with Nerion modules in two engine rooms and LNG tanks forward.",
+        "title": "Polar icebreaker",
+        "figure": "{icebreaker_demand} MW -> {icebreaker_n} modules",
+        "points": [
+          "Two engine rooms feed the electric propulsion, on LNG; {icebreaker_spare} in reserve.",
+          "Cold, dense air gives a gas turbine more power when the ship needs it most.",
+          "Modules start and stop with the ice, so the ones running stay near their best load."
+        ]
+      }
+    ]
+  },
+
+  "why": {
+    "title": "Why a container",
+    "items": [
+      ["Placed, not built", "The plant arrives finished and tested. A crane and a deck are enough: no engine room is built around it."],
+      ["Sized by counting", "Power comes in steps of {P} MW. One more container is the reserve, the growth or the replacement."],
+      ["Serviced by exchange", "A module that needs work is lifted off and another takes its place. The overhaul happens ashore."]
+    ]
+  },
+
+  "next": {
+    "title": "Built for what comes next.",
+    "items": [
+      ["{next_P} MW at {next_eff} %", "The next generation, in development: more power and higher efficiency from the same container and the same connections."],
+      ["Turbines now, a reactor later", "The power barge's hull is laid out to take a reactor when one is ready. The containers lift off and go to work elsewhere."]
+    ]
+  },
+
+  "contact_section": {
+    "title": "Tell us the power you need and the space you have.",
+    "text": "We answer with a layout, a module count and a fuel plan."
+  }
+}
